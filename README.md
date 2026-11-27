@@ -1,2 +1,2 @@
 # YTMiniPlayer
-Play Youtube Videos/Playlists while doing tasks!
+Features: Play youtube video/playlist on top, adblock, shuffle, repeat video/playlist.
